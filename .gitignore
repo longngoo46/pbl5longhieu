@@ -1,0 +1,21 @@
+# Reports & temporary Office files
+*.docx
+~$*.docx
+
+# Node / Frontend dependencies & build
+node_modules/
+dist/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Logs & OS junk
+logs/
+*.log
+.DS_Store
+Thumbs.db
